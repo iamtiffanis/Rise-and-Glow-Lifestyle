@@ -1,0 +1,811 @@
+<title>Rise & Glow Lifestyle Retreat: Winter</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+
+<style>
+  :root {
+    --bg: #FBF7FF;
+    --ink: #2E1A47;
+    --accent: #5B3A8C;
+    --gold: #D9B65B;
+    --cream: #F3EBF9;
+    --muted: #8B7AA0;
+    --white: #FFFFFF;
+    color-scheme: light;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  nav {
+    position: fixed;
+    top: env(safe-area-inset-top, 0px);
+    left: 0; right: 0;
+    z-index: 100;
+    background: rgba(251,247,255,0.92);
+    backdrop-filter: blur(12px);
+    padding: 18px max(24px, env(safe-area-inset-left, 0px));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(91,58,140,0.12);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+
+  .nav-back {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px max(24px, env(safe-area-inset-left, 0px)) 80px;
+    background: linear-gradient(160deg, #2E1A47 0%, #3D2660 50%, #1A0F2E 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stars {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 15% 20%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1px 1px at 35% 65%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 60% 15%, rgba(217,182,91,0.7) 0%, transparent 100%),
+      radial-gradient(1px 1px at 80% 40%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 25% 80%, rgba(255,255,255,0.3) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 70% 75%, rgba(217,182,91,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 90% 85%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 45% 45%, rgba(255,255,255,0.3) 0%, transparent 100%);
+    pointer-events: none;
+  }
+
+  .moon {
+    position: absolute;
+    top: 60px; right: 80px;
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #F5E6C0, #D9B65B);
+    box-shadow: 0 0 40px rgba(217,182,91,0.3);
+    opacity: 0.85;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-weight: 500;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 12px;
+    text-wrap: balance;
+    position: relative;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-style: italic;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 32px;
+    position: relative;
+  }
+
+  .hero-details {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+    position: relative;
+  }
+
+  .hero-detail {
+    text-align: center;
+  }
+
+  .hero-detail .label {
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .hero-detail .value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--white);
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--accent);
+    color: var(--white);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.2s;
+    position: relative;
+  }
+
+  .btn:hover { background: #3D2660; transform: translateY(-1px); }
+  .btn-gold { background: var(--gold); color: var(--ink); }
+  .btn-gold:hover { background: #c9a645; }
+  .btn-outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,0.3); }
+  .btn-outline:hover { background: rgba(255,255,255,0.08); }
+
+  /* CONTENT SECTIONS */
+  .content-section {
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 20px;
+    text-wrap: balance;
+  }
+
+  .section-title em { font-style: italic; color: var(--accent); }
+
+  .section-body {
+    font-size: 0.95rem;
+    color: var(--ink);
+    opacity: 0.75;
+    line-height: 1.9;
+  }
+
+  .divider {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    margin: 24px 0;
+  }
+
+  /* EXPERIENCE GRID */
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+  }
+
+  .exp-card {
+    background: var(--white);
+    border: 1px solid rgba(91,58,140,0.08);
+    border-radius: 4px;
+    padding: 32px 24px;
+  }
+
+  .exp-icon {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .exp-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .exp-card p {
+    font-size: 0.85rem;
+    color: var(--ink);
+    opacity: 0.65;
+    line-height: 1.7;
+  }
+
+  /* SCHEDULE */
+  .schedule-section {
+    background: var(--ink);
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .schedule-inner {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .schedule-inner .section-eyebrow { color: var(--gold); }
+  .schedule-inner .section-title { color: var(--white); }
+
+  .schedule-day {
+    margin-top: 48px;
+  }
+
+  .schedule-day h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .schedule-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .schedule-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .schedule-time {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.35);
+    min-width: 80px;
+    padding-top: 2px;
+    letter-spacing: 0.06em;
+  }
+
+  .schedule-desc h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    color: var(--white);
+    font-weight: 400;
+    margin-bottom: 2px;
+  }
+
+  .schedule-desc p {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.5;
+  }
+
+  /* INVESTMENT */
+  .investment-section {
+    background: var(--cream);
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .investment-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin-top: 48px;
+  }
+
+  .pricing-card {
+    background: var(--white);
+    border: 1px solid rgba(91,58,140,0.1);
+    border-radius: 4px;
+    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pricing-card.featured {
+    background: var(--ink);
+    border-color: var(--ink);
+  }
+
+  .pricing-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .pricing-card.featured h3 { color: var(--white); }
+
+  .price-amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .pricing-card.featured .price-amount { color: var(--gold); }
+
+  .price-note {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .pricing-card.featured .price-note { color: rgba(255,255,255,0.45); }
+
+  .pricing-includes {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    margin-bottom: 28px;
+  }
+
+  .pricing-includes li {
+    font-size: 0.85rem;
+    color: var(--ink);
+    opacity: 0.7;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    line-height: 1.5;
+  }
+
+  .pricing-card.featured .pricing-includes li { color: rgba(255,255,255,0.65); opacity: 1; }
+
+  .pricing-includes li::before {
+    content: '✦';
+    color: var(--gold);
+    font-size: 0.6rem;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
+  .pricing-cta {
+    display: block;
+    text-align: center;
+    padding: 14px 24px;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s;
+  }
+
+  .pricing-card.featured .pricing-cta { background: var(--gold); color: var(--ink); }
+  .pricing-cta:hover { opacity: 0.85; }
+
+  /* FAQ */
+  .faq-section {
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    border-bottom: 1px solid rgba(91,58,140,0.1);
+    padding: 28px 0;
+  }
+
+  .faq-item h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+
+  .faq-item p {
+    font-size: 0.88rem;
+    color: var(--ink);
+    opacity: 0.65;
+    line-height: 1.8;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 48px max(24px, env(safe-area-inset-left, 0px));
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+  }
+
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .experience-grid { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: 1fr; }
+    .moon { width: 60px; height: 60px; top: 40px; right: 24px; }
+    .hero-details { gap: 20px; }
+  }
+</style>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">Rise & Glow Lifestyle</a>
+  <a href="index.html" class="nav-back">← All Retreats</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="stars"></div>
+  <div class="moon"></div>
+
+  <p class="hero-eyebrow">Rise & Glow Lifestyle Retreat</p>
+  <h1>Winter<br><em>Know Your Design</em></h1>
+  <p class="hero-sub">February 19–22, 2027 · Alabama</p>
+
+  <div class="hero-details">
+    <div class="hero-detail">
+      <span class="label">Dates</span>
+      <span class="value">Feb 19–22, 2027</span>
+    </div>
+    <div class="hero-detail">
+      <span class="label">Format</span>
+      <span class="value">Arrival eve + 2 full days</span>
+    </div>
+    <div class="hero-detail">
+      <span class="label">Seats</span>
+      <span class="value">15 women only</span>
+    </div>
+    <div class="hero-detail">
+      <span class="label">Investment</span>
+      <span class="value">$2,200 / person</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;">
+    <a href="#invest" class="btn btn-gold">Reserve Your Spot</a>
+    <a href="#experience" class="btn btn-outline">See What's Included</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="content-section">
+  <p class="section-eyebrow">The Winter Invitation</p>
+  <h2 class="section-title">Winter isn't a season to push through.<br><em>It's a season to receive.</em></h2>
+  <div class="divider"></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+    <p class="section-body">
+      Every January, we're handed the same script: new year, new goals, new you.
+      But winter is a season of introspection, dreaming, and going inward —
+      not forcing plans because the calendar says so.
+      <br><br>
+      The Rise & Glow Lifestyle Winter Retreat is for women who want to work
+      <em>with</em> the season's energy, not against it. We'll use Astrology,
+      Human Design, and the CRAFT framework to let clarity come to you —
+      so you're ready to move when spring arrives.
+    </p>
+    <p class="section-body">
+      This isn't a vision board party. It's not a hustle retreat. It's a carefully
+      held space for 15 women to go deep — into their charts, their bodies,
+      their intentions — and leave with something real.
+      <br><br>
+      You'll know exactly what 2027 is activating in your life. You'll have a
+      CRAFT plan rooted in your actual design. And you'll carry a bracelet
+      you made yourself as a physical anchor for everything you're calling in.
+    </p>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<div style="background:var(--cream);padding:96px max(24px,env(safe-area-inset-left,0px));" id="experience">
+  <div style="max-width:1100px;margin:0 auto;">
+    <p class="section-eyebrow">What's Included</p>
+    <h2 class="section-title">Every moment is <em>intentional.</em></h2>
+    <div class="experience-grid">
+      <div class="exp-card">
+        <span class="exp-icon">🌙</span>
+        <h4>Birth Chart + HD Deep Dive</h4>
+        <p>Your personalized profection year reading, your Human Design type and strategy, and what it all means for your body, bank, and bonds in 2027.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">✦</span>
+        <h4>CRAFT Goal-Setting Workshop</h4>
+        <p>The proprietary CRAFT framework — a structured, embodied alternative to SMART goals — applied to your specific design and 2027 intentions.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">🧘🏾‍♀️</span>
+        <h4>Restorative Yoga Sessions</h4>
+        <p>Supported, restorative poses held in bolsters and blankets — designed to open and restore, not perform. Movement that honors winter's slow energy.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">💜</span>
+        <h4>Reiki Closing Ritual</h4>
+        <p>A reiki-infused closing ceremony to energetically seal everything you've set, released, and received during the retreat weekend.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">📿</span>
+        <h4>Wire-Wrapped Bracelet Making</h4>
+        <p>Create your own astrology bracelet — house-zodiac beads, sun/moon/rising charms — a wearable anchor for your intentions you can touch any time.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">🍷</span>
+        <h4>Meals, Drinks & Community</h4>
+        <p>Two full days of nourishment — meals, wine and mocktails, and 15 women who understand what it means to be in between chapters and reaching for more.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCHEDULE -->
+<div class="schedule-section">
+  <div class="schedule-inner">
+    <p class="section-eyebrow">The Weekend</p>
+    <h2 class="section-title" style="color:white;">A glimpse at <em style="color:var(--gold);">your retreat.</em></h2>
+
+    <div class="schedule-day">
+      <h4>Wednesday Evening · Arrival</h4>
+      <div class="schedule-items">
+        <div class="schedule-item">
+          <span class="schedule-time">Evening</span>
+          <div class="schedule-desc">
+            <h5>Arrive & Settle In</h5>
+            <p>Check in, find your space, meet the women you'll spend the weekend with.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Night</span>
+          <div class="schedule-desc">
+            <h5>Opening Circle</h5>
+            <p>Introductions, intentions, and a soft landing into the retreat container.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <h4>Thursday · Know Your Design</h4>
+      <div class="schedule-items">
+        <div class="schedule-item">
+          <span class="schedule-time">Morning</span>
+          <div class="schedule-desc">
+            <h5>Restorative Yoga + Breathwork</h5>
+            <p>A slow, supported morning practice to drop in and open the body.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Midday</span>
+          <div class="schedule-desc">
+            <h5>Birth Chart & Profection Year Reading</h5>
+            <p>What is 2027 activating in your chart? What house is lit up — and what does that mean for body, bank, and bonds?</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Afternoon</span>
+          <div class="schedule-desc">
+            <h5>Human Design Deep Dive</h5>
+            <p>Your type, strategy, and authority — applied to how you work, rest, and relate.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Evening</span>
+          <div class="schedule-desc">
+            <h5>Dinner + Free Time</h5>
+            <p>Nourishment, conversation, rest. The retreat works between the sessions too.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <h4>Friday · Plant Your Intentions</h4>
+      <div class="schedule-items">
+        <div class="schedule-item">
+          <span class="schedule-time">Morning</span>
+          <div class="schedule-desc">
+            <h5>Restorative Yoga + Journaling</h5>
+            <p>A gentle morning to integrate what came through yesterday.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Midday</span>
+          <div class="schedule-desc">
+            <h5>CRAFT Goal-Setting Workshop</h5>
+            <p>Calibrate, Release, Activate, Feel, Trust — your 2027 intentions for body, bank, and bonds, in your own design.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Afternoon</span>
+          <div class="schedule-desc">
+            <h5>Bracelet Making</h5>
+            <p>Wire-wrap your astrology bracelet. Sun, moon, and rising charms. House-zodiac beads. Your wearable intention.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <span class="schedule-time">Evening</span>
+          <div class="schedule-desc">
+            <h5>Reiki Closing Ritual</h5>
+            <p>A reiki-charged ceremony to seal the weekend and send you home rooted.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <h4>Saturday Morning · Departure</h4>
+      <div class="schedule-items">
+        <div class="schedule-item">
+          <span class="schedule-time">Morning</span>
+          <div class="schedule-desc">
+            <h5>Final Breakfast + Goodbyes</h5>
+            <p>A slow morning together before you carry the weekend home with you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INVESTMENT -->
+<div class="investment-section" id="invest">
+  <div class="investment-inner">
+    <p class="section-eyebrow">Your Investment</p>
+    <h2 class="section-title">Choose how you <em>show up.</em></h2>
+    <p class="section-body" style="max-width:580px;">
+      15 seats total. When they're gone, they're gone. The Winter retreat is
+      the only one open for individual booking right now — Spring, Summer, and Fall
+      are waitlist only unless you claim the full year.
+    </p>
+
+    <div class="pricing-grid">
+
+      <!-- Single -->
+      <div class="pricing-card">
+        <h3>Winter Retreat</h3>
+        <div class="price-amount">$2,200</div>
+        <p class="price-note">One-time payment · this retreat only</p>
+        <ul class="pricing-includes">
+          <li>2 nights accommodation</li>
+          <li>All meals and drinks included</li>
+          <li>Birth chart + profection year reading</li>
+          <li>Human Design deep dive</li>
+          <li>CRAFT goal-setting workshop</li>
+          <li>Restorative yoga sessions</li>
+          <li>Wire-wrapped bracelet craft</li>
+          <li>Reiki closing ritual</li>
+        </ul>
+        <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Reserve My Spot</a>
+      </div>
+
+      <!-- Full Year PIF -->
+      <div class="pricing-card featured">
+        <h3>All 4 Retreats — Paid in Full ✦</h3>
+        <div class="price-amount">$8,000</div>
+        <p class="price-note">Save $800 · most popular</p>
+        <ul class="pricing-includes">
+          <li>Winter, Spring, Summer & Fall retreats</li>
+          <li>Priority spot selection for all 4</li>
+          <li>4 months of async coaching with Tiffani</li>
+          <li>Month 1 begins at payment</li>
+          <li>Months 2–4 spaced seasonally</li>
+          <li>Voice note access between retreats</li>
+        </ul>
+        <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Claim My Full Year</a>
+      </div>
+
+      <!-- Full Year Payment Plan -->
+      <div class="pricing-card">
+        <h3>All 4 Retreats — Payment Plan</h3>
+        <div class="price-amount" style="font-size:2rem;">$8,300</div>
+        <p class="price-note">$800 deposit + $625/mo × 12 months</p>
+        <ul class="pricing-includes">
+          <li>Winter, Spring, Summer & Fall retreats</li>
+          <li>4 quarterly 1:1 coaching sessions</li>
+          <li>One session per season</li>
+          <li>Scheduled around each retreat</li>
+          <li>Flexible monthly payments</li>
+        </ul>
+        <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Start With a Deposit</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="faq-section">
+  <p class="section-eyebrow">Questions</p>
+  <h2 class="section-title">The things you're <em>wondering.</em></h2>
+
+  <div class="faq-item">
+    <h4>Where exactly is the retreat located?</h4>
+    <p>The venue is a private retreat space in Alabama, shared with confirmed guests. It's a beautiful, intentional setting — details go out after you reserve your spot.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Do I need to know anything about Astrology or Human Design?</h4>
+    <p>Not at all. This retreat meets you exactly where you are. If you're brand new, you'll leave with a foundation. If you have some knowledge, you'll go deeper than you expected.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>What do I need to bring?</h4>
+    <p>Yourself and an open mind. A full packing and prep list goes out to all confirmed guests. The retreat provides yoga props, materials for your bracelet, and all meals.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Is there a refund policy?</h4>
+    <p>Deposits are non-refundable but transferable — if something comes up, you can transfer your spot to another woman. Full payment details are shared after your deposit.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>I want to come to all 4 — how do I lock in the full year?</h4>
+    <p>Select the full year option when you submit your reservation. You'll hear from Tiffani directly to get everything set up. Spring, Summer, and Fall dates will be announced to full-year members first.</p>
+  </div>
+</div>
+
+<!-- FOOTER CTA -->
+<div style="background:var(--accent);padding:80px max(24px,env(safe-area-inset-left,0px));text-align:center;">
+  <p style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:16px;">15 seats · February 19–22, 2027</p>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:300;color:white;margin-bottom:32px;text-wrap:balance;">Winter is waiting.<br><em style="color:var(--gold);">So is your spot.</em></h2>
+  <a href="https://tally.so/r/2jev7L" target="_blank" class="btn btn-gold">Reserve Your Winter Spot →</a>
+</div>
+
+<footer>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:white;margin-bottom:12px;">Rise & Glow Lifestyle</p>
+  <p>Questions? <a href="https://instagram.com/iamtiffanis" target="_blank">@iamtiffanis</a> on Instagram</p>
+  <br>
+  <p><a href="index.html">← Back to all retreats</a></p>
+  <br>
+  <p style="font-size:0.72rem;opacity:0.5;">© 2027 Rise & Glow Lifestyle</p>
+</footer>

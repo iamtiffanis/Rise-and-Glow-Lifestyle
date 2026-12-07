@@ -1,0 +1,852 @@
+<title>Rise & Glow Lifestyle Retreats</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+
+<style>
+  :root {
+    --bg: #FBF7FF;
+    --ink: #2E1A47;
+    --accent: #5B3A8C;
+    --gold: #D9B65B;
+    --cream: #F3EBF9;
+    --muted: #8B7AA0;
+    --white: #FFFFFF;
+    color-scheme: light;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: env(safe-area-inset-top, 0px);
+    left: 0; right: 0;
+    z-index: 100;
+    background: rgba(251,247,255,0.92);
+    backdrop-filter: blur(12px);
+    padding: 18px max(24px, env(safe-area-inset-left, 0px));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(91,58,140,0.12);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+  }
+
+  .nav-links a:hover { opacity: 1; }
+
+  /* HERO */
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px max(24px, env(safe-area-inset-left, 0px)) 80px;
+    background: linear-gradient(160deg, #FBF7FF 0%, #EDE0F9 60%, #DDD0F0 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,182,91,0.12) 0%, transparent 70%);
+    top: -100px; right: -150px;
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 12px;
+    text-wrap: balance;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-style: italic;
+    color: var(--muted);
+    margin-bottom: 32px;
+    max-width: 540px;
+  }
+
+  .hero-desc {
+    max-width: 560px;
+    font-size: 0.95rem;
+    color: var(--ink);
+    opacity: 0.75;
+    margin-bottom: 48px;
+    line-height: 1.8;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--accent);
+    color: var(--white);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .btn:hover { background: var(--ink); transform: translateY(-1px); }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+  }
+
+  .btn-outline:hover { background: var(--accent); color: var(--white); }
+
+  .btn-gold {
+    background: var(--gold);
+    color: var(--ink);
+  }
+
+  .btn-gold:hover { background: #c9a645; }
+
+  /* SCROLL CARET */
+  .scroll-cue {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.4;
+    animation: bob 2.4s ease-in-out infinite;
+  }
+
+  .scroll-cue span {
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+
+  .scroll-cue svg { display: block; }
+
+  @keyframes bob {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(6px); }
+  }
+
+  /* SECTION */
+  section {
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 20px;
+    text-wrap: balance;
+  }
+
+  .section-title em { font-style: italic; color: var(--accent); }
+
+  .section-body {
+    font-size: 0.95rem;
+    color: var(--ink);
+    opacity: 0.75;
+    max-width: 620px;
+    line-height: 1.9;
+  }
+
+  /* PHILOSOPHY */
+  .philosophy {
+    background: var(--ink);
+    color: var(--white);
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .philosophy-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+
+  .philosophy .section-eyebrow { color: var(--gold); }
+
+  .philosophy .section-title { color: var(--white); }
+
+  .philosophy .section-body { color: rgba(255,255,255,0.72); max-width: 100%; }
+
+  .philosophy-pillars {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .pillar {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .pillar-icon {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: rgba(217,182,91,0.15);
+    border: 1px solid rgba(217,182,91,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.1rem;
+  }
+
+  .pillar-text h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+
+  .pillar-text p {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.6;
+  }
+
+  /* RETREAT CARDS */
+  .retreats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 56px;
+  }
+
+  .retreat-card {
+    background: var(--white);
+    border: 1px solid rgba(91,58,140,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.25s, box-shadow 0.25s;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .retreat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 48px rgba(46,26,71,0.12);
+  }
+
+  .card-banner {
+    height: 8px;
+  }
+
+  .card-banner.winter { background: linear-gradient(90deg, #5B3A8C, #8B6BBF); }
+  .card-banner.spring { background: linear-gradient(90deg, #3D7A5F, #6AAE8E); }
+  .card-banner.summer { background: linear-gradient(90deg, #D9B65B, #E8C97A); }
+  .card-banner.fall   { background: linear-gradient(90deg, #A0522D, #C47B4A); }
+
+  .card-body {
+    padding: 32px 28px 28px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card-season {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+
+  .card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .card-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+
+  .card-desc {
+    font-size: 0.88rem;
+    color: var(--ink);
+    opacity: 0.7;
+    line-height: 1.7;
+    flex: 1;
+    margin-bottom: 24px;
+  }
+
+  .card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(91,58,140,0.08);
+  }
+
+  .card-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .card-cta {
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .card-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background: rgba(91,58,140,0.08);
+    color: var(--accent);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+
+  .card-badge.open { background: rgba(61,122,95,0.1); color: #3D7A5F; }
+  .card-badge.waitlist { background: rgba(217,182,91,0.15); color: #8C6B00; }
+
+  /* BUNDLE */
+  .bundle-section {
+    background: linear-gradient(135deg, var(--ink) 0%, #3D2660 100%);
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .bundle-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .bundle-inner .section-eyebrow { color: var(--gold); }
+  .bundle-inner .section-title { color: var(--white); margin: 0 auto 20px; max-width: 700px; }
+
+  .bundle-inner .section-body {
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto 48px;
+  }
+
+  .bundle-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .bundle-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 4px;
+    padding: 36px 28px;
+    text-align: left;
+  }
+
+  .bundle-card.featured {
+    background: rgba(217,182,91,0.1);
+    border-color: rgba(217,182,91,0.3);
+  }
+
+  .bundle-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .bundle-card .price-big {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .bundle-card .price-sub {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 24px;
+  }
+
+  .bundle-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .bundle-card ul li {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.72);
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .bundle-card ul li::before {
+    content: '✦';
+    color: var(--gold);
+    font-size: 0.6rem;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
+  .savings-badge {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--ink);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 32px;
+  }
+
+  /* HOST */
+  .host-section {
+    background: var(--cream);
+    padding: 96px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .host-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+
+  .host-photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 4px;
+    filter: grayscale(15%);
+  }
+
+  .host-creds {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 28px;
+  }
+
+  .cred-tag {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    padding: 5px 12px;
+    background: rgba(91,58,140,0.08);
+    color: var(--accent);
+    border-radius: 20px;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 48px max(24px, env(safe-area-inset-left, 0px));
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+  }
+
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* DIVIDER */
+  .divider {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    margin: 24px 0;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+
+    .philosophy-inner {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    .retreats-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .bundle-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .host-inner {
+      grid-template-columns: 1fr;
+    }
+
+    .host-photo {
+      max-width: 280px;
+      margin: 0 auto;
+      display: block;
+    }
+  }
+</style>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Rise & Glow Lifestyle</a>
+  <ul class="nav-links">
+    <li><a href="#retreats">The Retreats</a></li>
+    <li><a href="#bundle">Full Year</a></li>
+    <li><a href="#host">Your Host</a></li>
+    <li><a href="winter.html" style="color:var(--accent);opacity:1;font-weight:500;">Reserve Winter →</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <p class="hero-eyebrow">2027 Seasonal Retreat Series</p>
+  <h1>Rise & Glow Lifestyle<br><em>Retreats</em></h1>
+  <p class="hero-sub">Four seasons. Four transformations. One full year of becoming.</p>
+  <p class="hero-desc">
+    What if your goals moved with nature's rhythm instead of against it?
+    Each season, 15 women gather to go inward, receive, create, and embody the
+    version of themselves that's already waiting.
+  </p>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;">
+    <a href="winter.html" class="btn">Reserve Your Winter Spot</a>
+    <a href="#bundle" class="btn btn-outline">Claim the Full Year</a>
+  </div>
+  <div class="scroll-cue">
+    <span>Explore</span>
+    <svg width="16" height="24" viewBox="0 0 16 24" fill="none">
+      <path d="M8 4v16M2 14l6 6 6-6" stroke="#2E1A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</div>
+
+<!-- PHILOSOPHY -->
+<div class="philosophy">
+  <div class="philosophy-inner">
+    <div>
+      <p class="section-eyebrow">The Philosophy</p>
+      <h2 class="section-title" style="color:white;">Nature doesn't rush. <em style="color:var(--gold);">Neither should you.</em></h2>
+      <div class="divider"></div>
+      <p class="section-body">
+        January 1st doesn't hold any special cosmic weight. But the seasons do.
+        Each one carries a distinct energy — an invitation to show up differently,
+        to focus on something specific, to honor where you actually are.
+        <br><br>
+        The Rise & Glow Lifestyle retreat series is built around that truth.
+        Using Astrology, Human Design, and the CRAFT framework, each retreat
+        meets the season's energy exactly where it is — and helps you do the same.
+      </p>
+    </div>
+    <div class="philosophy-pillars">
+      <div class="pillar">
+        <div class="pillar-icon">✦</div>
+        <div class="pillar-text">
+          <h4>Body</h4>
+          <p>Restorative yoga, embodiment practices, and movement that works with your design — not against it.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">✦</div>
+        <div class="pillar-text">
+          <h4>Bank</h4>
+          <p>Aligned goal-setting using the CRAFT framework so your income intentions have roots, not just wings.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">✦</div>
+        <div class="pillar-text">
+          <h4>Bonds</h4>
+          <p>Community with women who get it — in a room together, away from the noise, fully present.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RETREATS -->
+<section id="retreats">
+  <p class="section-eyebrow">The Series</p>
+  <h2 class="section-title">Four retreats.<br><em>Four seasons of you.</em></h2>
+  <p class="section-body">
+    Each retreat is a complete experience on its own. Together, they're a full year
+    of intentional becoming — guided by the seasons, your chart, and a community
+    of women on the same path.
+  </p>
+
+  <div class="retreats-grid">
+
+    <!-- WINTER -->
+    <a href="winter.html" class="retreat-card">
+      <div class="card-banner winter"></div>
+      <div class="card-body">
+        <span class="card-badge open">Now Open — Feb 19–22</span>
+        <p class="card-season">Winter · Know Your Design</p>
+        <h3 class="card-title">Rise & Glow<br>Lifestyle Retreat</h3>
+        <p class="card-subtitle">Winter</p>
+        <p class="card-desc">
+          Go inward. Winter is a season for introspection, dreaming, and receiving.
+          We'll dive deep into your birth chart and Human Design, uncover what
+          2027 is activating in your life, and let clarity come to you — not chase it.
+          Restorative yoga, reiki, wire-wrapped bracelet making, and the CRAFT framework.
+        </p>
+        <div class="card-meta">
+          <span class="card-price">$2,200</span>
+          <span class="card-cta">Reserve your spot →</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- SPRING -->
+    <a href="spring.html" class="retreat-card">
+      <div class="card-banner spring"></div>
+      <div class="card-body">
+        <span class="card-badge waitlist">Join Waitlist</span>
+        <p class="card-season">Spring · Plant Your Vision</p>
+        <h3 class="card-title">Rise & Glow<br>Lifestyle Retreat</h3>
+        <p class="card-subtitle">Spring</p>
+        <p class="card-desc">
+          Take action. Spring is when what lay dormant all winter begins to push through.
+          We'll translate the insight you received into rooted, season-aligned goals
+          using CRAFT — and move your body in ways that reflect your new energy.
+        </p>
+        <div class="card-meta">
+          <span class="card-price">$2,200</span>
+          <span class="card-cta">Join the waitlist →</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- SUMMER -->
+    <a href="summer.html" class="retreat-card">
+      <div class="card-banner summer"></div>
+      <div class="card-body">
+        <span class="card-badge waitlist">Join Waitlist</span>
+        <p class="card-season">Summer · Embody Your Power</p>
+        <h3 class="card-title">Rise & Glow<br>Lifestyle Retreat</h3>
+        <p class="card-subtitle">Summer</p>
+        <p class="card-desc">
+          Full expression. Summer is for living it out loud — in your body, your work,
+          your relationships. We'll celebrate what's growing, amplify what's working,
+          and make space to fully inhabit the woman you've been becoming.
+        </p>
+        <div class="card-meta">
+          <span class="card-price">$2,200</span>
+          <span class="card-cta">Join the waitlist →</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- FALL -->
+    <a href="fall.html" class="retreat-card">
+      <div class="card-banner fall"></div>
+      <div class="card-body">
+        <span class="card-badge waitlist">Join Waitlist</span>
+        <p class="card-season">Fall · Harvest & Release</p>
+        <h3 class="card-title">Rise & Glow<br>Lifestyle Retreat</h3>
+        <p class="card-subtitle">Fall</p>
+        <p class="card-desc">
+          Honor the arc. Fall asks you to celebrate what grew, release what didn't,
+          and prepare to go inward again — completing the full seasonal circle.
+          Gratitude, reflection, ritual, and the wisdom to begin again.
+        </p>
+        <div class="card-meta">
+          <span class="card-price">$2,200</span>
+          <span class="card-cta">Join the waitlist →</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- BUNDLE -->
+<div class="bundle-section" id="bundle">
+  <div class="bundle-inner">
+    <p class="section-eyebrow">The Full Year</p>
+    <h2 class="section-title">Commit to all four.<br><em style="color:var(--gold);">Save $800. Unlock more.</em></h2>
+    <p class="section-body" style="margin:0 auto 32px;">
+      Women who commit to the full year don't just attend four retreats —
+      they experience a complete seasonal transformation with ongoing support between each one.
+    </p>
+    <div class="savings-badge">Save $800 vs. booking individually</div>
+
+    <div class="bundle-cards">
+      <div class="bundle-card">
+        <h3>Payment Plan</h3>
+        <div class="price-big">$8,300</div>
+        <p class="price-sub">$800 deposit + $625/month × 12 months</p>
+        <ul>
+          <li>All 4 seasonal retreats (Winter, Spring, Summer, Fall)</li>
+          <li>4 quarterly 1:1 coaching sessions with Tiffani</li>
+          <li>One session per season, scheduled around each retreat</li>
+          <li>Flexible monthly payments</li>
+        </ul>
+      </div>
+
+      <div class="bundle-card featured">
+        <h3>Paid in Full ✦</h3>
+        <div class="price-big">$8,000</div>
+        <p class="price-sub">One payment · most popular</p>
+        <ul>
+          <li>All 4 seasonal retreats (Winter, Spring, Summer, Fall)</li>
+          <li>4 months of async coaching with Tiffani</li>
+          <li>Month 1 begins at payment, then each season</li>
+          <li>Voice note access between retreats</li>
+          <li>Priority spot selection for all 4 retreats</li>
+        </ul>
+      </div>
+    </div>
+
+    <a href="winter.html#bundle" class="btn btn-gold">Claim Your Full Year →</a>
+  </div>
+</div>
+
+<!-- HOST -->
+<div class="host-section" id="host">
+  <div class="host-inner">
+    <div>
+      <img src="tiffani.jpg" alt="Tiffani, your retreat host" class="host-photo">
+    </div>
+    <div>
+      <p class="section-eyebrow">Your Host</p>
+      <h2 class="section-title">Hi, I'm <em>Tiffani.</em></h2>
+      <div class="divider"></div>
+      <p class="section-body" style="max-width:100%;">
+        I'm a self-love coach, Reiki practitioner, restorative yoga teacher, and the
+        creator of the CRAFT framework — a goal-setting methodology built for women
+        who are tired of forcing plans that don't fit their actual life.
+        <br><br>
+        I built this retreat series because I believe the seasons are one of the most
+        powerful tools we have — and most of us have been trained to ignore them.
+        Every retreat I host is an invitation to come back to your own rhythm,
+        your own design, and your own definition of a fulfilling life.
+        <br><br>
+        I'll see you in the room.
+      </p>
+      <div class="host-creds">
+        <span class="cred-tag">Self-Love Coach</span>
+        <span class="cred-tag">Usui Reiki Practitioner</span>
+        <span class="cred-tag">Womb Reiki Practitioner</span>
+        <span class="cred-tag">Restorative Yoga Teacher</span>
+        <span class="cred-tag">Holistic Birth Doula</span>
+        <span class="cred-tag">CRAFT Framework Creator</span>
+        <span class="cred-tag">Astro-HD Guide</span>
+      </div>
+      <br>
+      <a href="https://instagram.com/iamtiffanis" target="_blank" class="btn btn-outline" style="margin-top:8px;">@iamtiffanis</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:white;margin-bottom:12px;">Rise & Glow Lifestyle</p>
+  <p>Questions? Reach out on Instagram <a href="https://instagram.com/iamtiffanis" target="_blank">@iamtiffanis</a></p>
+  <br>
+  <p style="font-size:0.72rem;opacity:0.5;">© 2027 Rise & Glow Lifestyle · All rights reserved</p>
+</footer>
