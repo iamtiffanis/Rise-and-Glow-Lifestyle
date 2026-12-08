@@ -21,8 +21,8 @@
     color: var(--ink);
     font-family: 'Jost', sans-serif;
     font-weight: 400;
-    font-size: 1.0625rem;
-    line-height: 1.75;
+    font-size: 1.2rem;
+    line-height: 1.8;
   }
 
   nav {
@@ -337,9 +337,22 @@
 
   .pricing-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 24px;
     margin-top: 48px;
+    max-width: 600px;
+  }
+
+  .pricing-group-label {
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(217,182,91,0.3);
   }
 
   .pricing-card {
@@ -725,11 +738,14 @@
 
     <div class="pricing-grid">
 
-      <!-- Single -->
+      <!-- SINGLE RETREAT -->
+      <p class="pricing-group-label">Winter Retreat Only</p>
+
+      <!-- Single PIF -->
       <div class="pricing-card">
-        <h3>Winter Retreat</h3>
+        <h3>Pay in Full</h3>
         <div class="price-amount">$2,200</div>
-        <p class="price-note">One-time payment · this retreat only</p>
+        <p class="price-note">One payment · reserve your seat today</p>
         <ul class="pricing-includes">
           <li>2 nights accommodation</li>
           <li>All meals and drinks included</li>
@@ -737,23 +753,39 @@
           <li>Human Design deep dive</li>
           <li>CRAFT goal-setting workshop</li>
           <li>Restorative yoga sessions</li>
-          <li>Wire-wrapped bracelet craft</li>
+          <li>Astrology birth chart bracelet craft</li>
           <li>Reiki closing ritual</li>
+          <li>Welcome gift on arrival</li>
         </ul>
         <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Reserve My Spot</a>
       </div>
 
+      <!-- Single Payment Plan -->
+      <div class="pricing-card">
+        <h3>Payment Plan</h3>
+        <div class="price-amount" style="font-size:2rem;">$2,300</div>
+        <p class="price-note">$500 deposit + $450/mo × 4 months</p>
+        <ul class="pricing-includes">
+          <li>Everything in Pay in Full</li>
+          <li>Spot held with $500 deposit</li>
+          <li>Remaining balance over 4 months</li>
+          <li>Final payment due before Feb 1</li>
+        </ul>
+        <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Start With a Deposit</a>
+      </div>
+
+      <!-- FULL YEAR -->
+      <p class="pricing-group-label" style="margin-top:32px;">All 4 Retreats — Save $800</p>
+
       <!-- Full Year PIF -->
       <div class="pricing-card featured">
-        <h3>All 4 Retreats — Paid in Full ✦</h3>
+        <h3>Full Year — Paid in Full ✦</h3>
         <div class="price-amount">$8,000</div>
-        <p class="price-note">Save $800 · most popular</p>
+        <p class="price-sub" style="color:rgba(255,255,255,0.7);margin-bottom:20px;">Most popular · save $800 vs. booking individually</p>
         <ul class="pricing-includes">
           <li>Winter, Spring, Summer & Fall retreats</li>
           <li>Priority spot selection for all 4</li>
           <li>4 months of async coaching with Tiffani</li>
-          <li>Month 1 begins at payment</li>
-          <li>Months 2–4 spaced seasonally</li>
           <li>Voice note access between retreats</li>
         </ul>
         <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Claim My Full Year</a>
@@ -761,14 +793,13 @@
 
       <!-- Full Year Payment Plan -->
       <div class="pricing-card">
-        <h3>All 4 Retreats — Payment Plan</h3>
+        <h3>Full Year — Payment Plan</h3>
         <div class="price-amount" style="font-size:2rem;">$8,300</div>
         <p class="price-note">$800 deposit + $625/mo × 12 months</p>
         <ul class="pricing-includes">
           <li>Winter, Spring, Summer & Fall retreats</li>
-          <li>4 quarterly 1:1 coaching sessions</li>
-          <li>One session per season</li>
-          <li>Scheduled around each retreat</li>
+          <li>4 quarterly 1:1 coaching sessions with Tiffani</li>
+          <li>One session per season, scheduled around each retreat</li>
           <li>Flexible monthly payments</li>
         </ul>
         <a href="https://tally.so/r/2jev7L" target="_blank" class="pricing-cta">Start With a Deposit</a>
