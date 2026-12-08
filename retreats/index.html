@@ -235,12 +235,11 @@
   }
 
   .philosophy-inner {
-    max-width: 1100px;
+    max-width: 760px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
-    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
   }
 
   .philosophy .section-eyebrow { color: var(--gold); }
@@ -290,8 +289,8 @@
   /* RETREAT CARDS */
   .retreats-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    grid-template-columns: 1fr;
+    gap: 32px;
     margin-top: 56px;
   }
 
@@ -303,8 +302,8 @@
     text-decoration: none;
     color: inherit;
     transition: transform 0.25s, box-shadow 0.25s;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 8px 1fr;
   }
 
   .retreat-card:hover {
@@ -313,13 +312,14 @@
   }
 
   .card-banner {
-    height: 8px;
+    width: 8px;
+    align-self: stretch;
   }
 
-  .card-banner.winter { background: linear-gradient(90deg, #5B3A8C, #8B6BBF); }
-  .card-banner.spring { background: linear-gradient(90deg, #3D7A5F, #6AAE8E); }
-  .card-banner.summer { background: linear-gradient(90deg, #D9B65B, #E8C97A); }
-  .card-banner.fall   { background: linear-gradient(90deg, #A0522D, #C47B4A); }
+  .card-banner.winter { background: linear-gradient(180deg, #5B3A8C, #8B6BBF); }
+  .card-banner.spring { background: linear-gradient(180deg, #3D7A5F, #6AAE8E); }
+  .card-banner.summer { background: linear-gradient(180deg, #D9B65B, #E8C97A); }
+  .card-banner.fall   { background: linear-gradient(180deg, #A0522D, #C47B4A); }
 
   .card-body {
     padding: 32px 28px 28px;
@@ -425,9 +425,12 @@
 
   .bundle-cards {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 24px;
     margin-bottom: 40px;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .bundle-card {
@@ -609,8 +612,9 @@
   <p class="hero-sub">Four seasons. Four transformations. One full year of becoming.</p>
   <p class="hero-desc">
     What if your goals moved with nature's rhythm instead of against it?
-    Each season, 15 women gather to go inward, receive, create, and embody the
-    version of themselves that's already waiting.
+    Four times a year, 15 women gather IRL — to slow down, go inward, reconnect,
+    and embody the version of themselves that's already been waiting.
+    This is what in-person does that no screen ever will.
   </p>
   <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;">
     <a href="winter.html" class="btn">Reserve Your Winter Spot</a>
@@ -639,6 +643,10 @@
         The Rise & Glow Lifestyle retreat series is built around that truth.
         Using Astrology, Human Design, and the CRAFT framework, each retreat
         meets the season's energy exactly where it is — and helps you do the same.
+        <br><br>
+        Science backs what your body already knows: when hearts gather in the same room,
+        the electromagnetic field of one person's heart can literally sync with another's.
+        That's not woo. That's physics. And it's why IRL changes everything.
       </p>
     </div>
     <div class="philosophy-pillars">
@@ -646,23 +654,71 @@
         <div class="pillar-icon">✦</div>
         <div class="pillar-text">
           <h4>Body</h4>
-          <p>Restorative yoga, embodiment practices, and movement that works with your design — not against it.</p>
+          <p>Restorative yoga, somatic practices, and movement designed around your Human Design — so you're not fighting your own nervous system to feel good in your skin. Leave feeling like home.</p>
         </div>
       </div>
       <div class="pillar">
         <div class="pillar-icon">✦</div>
         <div class="pillar-text">
           <h4>Bank</h4>
-          <p>Aligned goal-setting using the CRAFT framework so your income intentions have roots, not just wings.</p>
+          <p>CRAFT framework goal-setting so your income intentions have roots, not just wings. You'll leave with a season-aligned plan that actually fits your life — not a strategy you'll abandon by week two.</p>
         </div>
       </div>
       <div class="pillar">
         <div class="pillar-icon">✦</div>
         <div class="pillar-text">
           <h4>Bonds</h4>
-          <p>Community with women who get it — in a room together, away from the noise, fully present.</p>
+          <p>Women who get it — in a room together, away from the noise, fully present. The kind of community that makes you feel less alone in your becoming. And more possible in what you're building.</p>
         </div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOR YOU -->
+<div style="background:var(--cream);padding:64px max(24px,env(safe-area-inset-left,0px));">
+  <div style="max-width:760px;margin:0 auto;">
+    <p class="section-eyebrow">Who This Is For</p>
+    <h2 class="section-title">You're craving something <em>real.</em></h2>
+    <div class="divider"></div>
+    <p class="section-body" style="max-width:100%;margin-bottom:40px;">
+      You're done consuming content about transformation and ready to actually be in the room where it happens.
+      You want to look back on this year and know you chose yourself — on purpose, in community, out loud.
+    </p>
+
+    <div style="display:flex;flex-direction:column;gap:20px;">
+
+      <div style="display:flex;gap:20px;align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;">✦</div>
+        <div>
+          <h4 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--ink);margin-bottom:4px;">The aspiring or seasoned entrepreneur</h4>
+          <p style="font-size:1rem;color:var(--ink);line-height:1.75;">You're multi-passionate, vision-led, and tired of strategies that weren't built for how you actually think and move. You need a framework that honors your creativity — and women around you who understand the ride.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:20px;align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;">✦</div>
+        <div>
+          <h4 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--ink);margin-bottom:4px;">The woman who wants to disconnect — or document everything</h4>
+          <p style="font-size:1rem;color:var(--ink);line-height:1.75;">Maybe you're coming to put the phone down and just be present. Maybe you're a content creator ready to capture the whole journey. Either way, you belong here. The retreat is designed to hold both.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:20px;align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;">✦</div>
+        <div>
+          <h4 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--ink);margin-bottom:4px;">The one who knows something needs to shift</h4>
+          <p style="font-size:1rem;color:var(--ink);line-height:1.75;">You can't always name it. But you feel it — the restlessness, the knowing that there's more. You're not broken. You're ready. And gathering with other women who feel the same is exactly the catalyst you've been missing.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:48px;padding:28px 32px;background:var(--ink);border-radius:4px;border-left:4px solid var(--gold);">
+      <p style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:white;line-height:1.7;margin-bottom:12px;">
+        "The heart's electromagnetic field extends several feet beyond the body. When we gather in person, we don't just share ideas — we literally influence each other's nervous systems."
+      </p>
+      <p style="font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);">HeartMath Institute — why IRL gathering is irreplaceable</p>
     </div>
   </div>
 </div>
@@ -672,9 +728,9 @@
   <p class="section-eyebrow">The Series</p>
   <h2 class="section-title">Four retreats.<br><em>Four seasons of you.</em></h2>
   <p class="section-body">
-    Each retreat is a complete experience on its own. Together, they're a full year
-    of intentional becoming — guided by the seasons, your chart, and a community
-    of women on the same path.
+    Each retreat is a complete experience on its own — a weekend away with women who get it,
+    built around the season's energy, your chart, and what you're actually ready to become.
+    Leave with clarity, connection, and a plan that fits your life.
   </p>
 
   <div class="retreats-grid">
@@ -689,9 +745,11 @@
         <p class="card-subtitle">Winter</p>
         <p class="card-desc">
           Go inward. Winter is a season for introspection, dreaming, and receiving.
-          We'll dive deep into your birth chart and Human Design, uncover what
-          2027 is activating in your life, and let clarity come to you — not chase it.
-          Restorative yoga, reiki, wire-wrapped bracelet making, and the CRAFT framework.
+          You'll leave knowing what this year is actually asking of you — not what your to-do list demands.
+          We'll dive into your birth chart and Human Design, uncover what 2027 is activating, and let clarity arrive instead of chasing it.
+          Restorative yoga, reiki, astrology bracelet making, and the CRAFT framework.
+          <br><br>
+          <em style="color:var(--muted);">You'll leave: rested, clear, and finally ready to move with intention.</em>
         </p>
         <div class="card-meta">
           <span class="card-price">$2,200</span>
@@ -710,8 +768,10 @@
         <p class="card-subtitle">Spring</p>
         <p class="card-desc">
           Take action. Spring is when what lay dormant all winter begins to push through.
-          We'll translate the insight you received into rooted, season-aligned goals
-          using CRAFT — and move your body in ways that reflect your new energy.
+          You've done the dreaming. Now it's time to build — and to feel what it's like to move your body with the same energy you're bringing to your goals.
+          We'll translate your winter clarity into rooted, season-aligned plans using CRAFT, surrounded by women stepping into the same momentum.
+          <br><br>
+          <em style="color:var(--muted);">You'll leave: embodied, activated, and finally taking up the space you've been holding back from.</em>
         </p>
         <div class="card-meta">
           <span class="card-price">$2,200</span>
@@ -729,9 +789,11 @@
         <h3 class="card-title">Rise & Glow<br>Lifestyle Retreat: <em>Glow Getter</em></h3>
         <p class="card-subtitle">Summer</p>
         <p class="card-desc">
-          Full expression. Summer is for living it out loud — in your body, your work,
-          your relationships. We'll celebrate what's growing, amplify what's working,
-          and make space to fully inhabit the woman you've been becoming.
+          Full expression. Summer is for living it out loud — in your body, your work, your relationships.
+          This is the season to be seen. To stop making yourself smaller to make others comfortable.
+          We'll celebrate what's growing, amplify what's working, and claim the abundance that's been waiting for you to say yes to it.
+          <br><br>
+          <em style="color:var(--muted);">You'll leave: visible, magnetic, and no longer apologizing for how much you want.</em>
         </p>
         <div class="card-meta">
           <span class="card-price">$2,200</span>
@@ -749,9 +811,11 @@
         <h3 class="card-title">Rise & Glow<br>Lifestyle Retreat: <em>Ful-Figure</em></h3>
         <p class="card-subtitle">Fall</p>
         <p class="card-desc">
-          Step into the full picture. Fall is where you embrace who you've become —
-          in your body, your abundance, and your bonds. We'll deepen your relationship
-          with yourself and the people you love, and celebrate the woman you've grown into.
+          Step into the full picture. Fall is where you stop chasing fulfillment and start living it.
+          A season of harvest — your relationships, your legacy, your whole self.
+          We'll deepen your bond with yourself and the women around you, integrate what this year has grown in you, and settle into the kind of wholeness you used to only imagine.
+          <br><br>
+          <em style="color:var(--muted);">You'll leave: full. At home in your life. Exactly who you came here to become.</em>
         </p>
         <div class="card-meta">
           <span class="card-price">$2,200</span>
