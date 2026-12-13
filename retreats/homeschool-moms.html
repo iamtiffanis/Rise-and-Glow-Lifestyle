@@ -1,0 +1,717 @@
+<title>Rise & Glow Retreats for Homeschool Moms</title>
+<meta name="robots" content="noindex">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Open+Sans:wght@400;600&display=swap">
+
+<style>
+  :root {
+    --bg: #FBF7FF;
+    --ink: #2E1A47;
+    --accent: #5B3A8C;
+    --gold: #D9B65B;
+    --cream: #F3EBF9;
+    --muted: #8B7AA0;
+    --white: #FFFFFF;
+    color-scheme: light;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+line-height: 1.85;
+  }
+
+  nav {
+    position: fixed;
+    top: env(safe-area-inset-top, 0px);
+    left: 0; right: 0;
+    z-index: 100;
+    background: rgba(251,247,255,0.92);
+    backdrop-filter: blur(12px);
+    padding: 18px max(24px, env(safe-area-inset-left, 0px));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(91,58,140,0.12);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+
+  .nav-back {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 60svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 72px max(24px, env(safe-area-inset-left, 0px)) 60px;
+    background: linear-gradient(160deg, #2E1A47 0%, #3D2660 50%, #1A0F2E 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stars {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 15% 20%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1px 1px at 35% 65%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 60% 15%, rgba(217,182,91,0.7) 0%, transparent 100%),
+      radial-gradient(1px 1px at 80% 40%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 25% 80%, rgba(255,255,255,0.3) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 70% 75%, rgba(217,182,91,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 90% 85%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 45% 45%, rgba(255,255,255,0.3) 0%, transparent 100%);
+    pointer-events: none;
+  }
+
+  .moon {
+    position: absolute;
+    top: 60px; right: 80px;
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #F5E6C0, #D9B65B);
+    box-shadow: 0 0 40px rgba(217,182,91,0.3);
+    opacity: 0.85;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.82rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-weight: 500;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 12px;
+    text-wrap: balance;
+    position: relative;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-style: italic;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 32px;
+    position: relative;
+  }
+
+  .hero-details {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+    position: relative;
+  }
+
+  .hero-detail {
+    text-align: center;
+  }
+
+  .hero-detail .label {
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .hero-detail .value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    color: var(--white);
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--accent);
+    color: var(--white);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.2s;
+    position: relative;
+  }
+
+  .btn:hover { background: #3D2660; transform: translateY(-1px); }
+  .btn-gold { background: var(--gold); color: var(--ink); }
+  .btn-gold:hover { background: #c9a645; }
+  .btn-outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,0.3); }
+  .btn-outline:hover { background: rgba(255,255,255,0.08); }
+
+  /* CONTENT SECTIONS */
+  .content-section {
+    padding: 64px max(24px, env(safe-area-inset-left, 0px));
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-eyebrow {
+    font-size: 0.82rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 20px;
+    text-wrap: balance;
+  }
+
+  .section-title em { font-style: italic; color: var(--accent); }
+
+  .section-body {
+    font-size: 1.0625rem;
+    color: var(--ink);
+    opacity: 0.75;
+    line-height: 1.9;
+  }
+
+  .divider {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    margin: 24px 0;
+  }
+
+  /* EXPERIENCE GRID */
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+  }
+
+  .exp-card {
+    background: var(--white);
+    border: 1px solid rgba(91,58,140,0.08);
+    border-radius: 4px;
+    padding: 32px 24px;
+  }
+
+  .exp-icon {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .exp-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .exp-card p {
+    font-size: 1rem;
+    color: var(--ink);
+    line-height: 1.75;
+  }
+
+  /* SCHEDULE */
+  .schedule-section {
+    background: var(--ink);
+    padding: 64px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .schedule-inner {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .schedule-inner .section-eyebrow { color: var(--gold); }
+  .schedule-inner .section-title { color: var(--white); }
+
+  .schedule-day {
+    margin-top: 48px;
+  }
+
+  .schedule-day h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .schedule-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .schedule-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .schedule-time {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.35);
+    min-width: 80px;
+    padding-top: 2px;
+    letter-spacing: 0.06em;
+  }
+
+  .schedule-desc h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    color: var(--white);
+    font-weight: 400;
+    margin-bottom: 2px;
+  }
+
+  .schedule-desc p {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.5;
+  }
+
+  /* INVESTMENT */
+  .investment-section {
+    background: var(--cream);
+    padding: 64px max(24px, env(safe-area-inset-left, 0px));
+  }
+
+  .investment-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 48px;
+    max-width: 600px;
+  }
+
+  .pricing-group-label {
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(217,182,91,0.3);
+  }
+
+  .pricing-card {
+    background: var(--white);
+    border: 1px solid rgba(91,58,140,0.1);
+    border-radius: 4px;
+    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pricing-card.featured {
+    background: var(--ink);
+    border-color: var(--ink);
+  }
+
+  .pricing-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .pricing-card.featured h3 { color: var(--white); }
+
+  .price-amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .pricing-card.featured .price-amount { color: var(--gold); }
+
+  .price-note {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .pricing-card.featured .price-note { color: rgba(255,255,255,0.45); }
+
+  .pricing-includes {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    margin-bottom: 28px;
+  }
+
+  .pricing-includes li {
+    font-size: 0.85rem;
+    color: var(--ink);
+    opacity: 0.7;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    line-height: 1.5;
+  }
+
+  .pricing-card.featured .pricing-includes li { color: rgba(255,255,255,0.65); opacity: 1; }
+
+  .pricing-includes li::before {
+    content: '✦';
+    color: var(--gold);
+    font-size: 0.78rem;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
+  .pricing-cta {
+    display: block;
+    text-align: center;
+    padding: 14px 24px;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s;
+  }
+
+  .pricing-card.featured .pricing-cta { background: var(--gold); color: var(--ink); }
+  .pricing-cta:hover { opacity: 0.85; }
+
+  /* FAQ */
+  .faq-section {
+    padding: 64px max(24px, env(safe-area-inset-left, 0px));
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    border-bottom: 1px solid rgba(91,58,140,0.1);
+    padding: 28px 0;
+  }
+
+  .faq-item h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+
+  .faq-item p {
+    font-size: 1rem;
+    color: var(--ink);
+    opacity: 0.65;
+    line-height: 1.8;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 48px max(24px, env(safe-area-inset-left, 0px));
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+  }
+
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .experience-grid { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: 1fr; }
+    .moon { width: 60px; height: 60px; top: 40px; right: 24px; }
+    .hero-details { gap: 20px; }
+  }
+</style>
+
+<!-- NAV -->
+<nav>
+  <a href="../index.html" class="nav-logo">Rise & Glow Lifestyle</a>
+  <a href="index.html" class="nav-back">← All Retreats</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="stars"></div>
+  <div class="moon"></div>
+
+  <p class="hero-eyebrow">Rise & Glow Retreats · A Year of Seasons for Homeschool Moms</p>
+  <h1 style="font-size:clamp(2.2rem,5.2vw,4rem);max-width:900px;">For the multi-passionate homeschool mom crafting a life with her kids in mind, and <em>one of her own.</em></h1>
+  <p class="hero-sub">Four seasonal gatherings · 12 women each · Alabama</p>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:rgba(255,255,255,0.75);max-width:560px;text-align:center;margin-top:12px;margin-bottom:28px;line-height:1.6;">Come get a little witchy. Plan your year, reclaim your identity, and fill your cup with women who get it, before you go back to the life you're crafting.</p>
+
+  <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;">
+    <a href="#invest" class="btn btn-gold">Reserve Your Spot</a>
+    <a href="#arc" class="btn btn-outline">See the Year</a>
+  </div>
+</div>
+
+<!-- WHO IT'S FOR -->
+<div class="content-section">
+  <p class="section-eyebrow">Who This Is For</p>
+  <h2 class="section-title">You're teaching, building, and holding it all together. <em>Who's holding you?</em></h2>
+  <div class="divider"></div>
+  <p class="section-body" style="max-width:760px;">
+    You're juggling curriculum, a business or side hustle, your own health, and the kids who are
+    always right there. Some days it's the life you chose and love. Other days it's lonely,
+    especially when family doesn't get it, or someone has an opinion about homeschooling.
+    <br><br>
+    These retreats are for homeschool moms who want a place to land: moms who are just starting
+    out, moms who've been at it for years, and women who are hoping to be moms. Come as you are,
+    and leave with a plan, a rhythm that fits your real life, and a circle of women in your corner.
+  </p>
+  <div class="experience-grid" style="margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));">
+    <div class="exp-card"><span class="exp-icon">🌿</span><h4>The homeschool mom</h4><p>You're educating your kids at home and could use someone to ask "and how are you?"</p></div>
+    <div class="exp-card"><span class="exp-icon">✦</span><h4>The momprenuer</h4><p>You're building something of your own around the kids, and you want a clear brand and a plan that fits your actual days.</p></div>
+    <div class="exp-card"><span class="exp-icon">🌙</span><h4>The spiritual mom</h4><p>Astrology, moon cycles, energy work, ritual. This is the space where you don't have to explain any of it.</p></div>
+    <div class="exp-card"><span class="exp-icon">💜</span><h4>The mom craving her village</h4><p>You don't have a healthy village, or it's far away. Here, you'll build one.</p></div>
+  </div>
+  <p class="section-body" style="max-width:760px;margin-top:40px;font-size:1.1rem;">
+    <strong>A note on the vibe:</strong> this is a spirit-led space. Expect astrology, Human Design,
+    energy work, and ritual. It isn't centered on any one religion's teachings, so if you're looking
+    for a faith-based retreat, this one probably isn't the right fit, and that's okay.
+  </p>
+</div>
+
+<!-- THE YEAR -->
+<div style="background:var(--cream);padding:96px max(24px,env(safe-area-inset-left,0px));" id="arc">
+  <div style="max-width:1100px;margin:0 auto;">
+    <p class="section-eyebrow">A Year of Seasons</p>
+    <h2 class="section-title">Four gatherings. <em>One year of becoming.</em></h2>
+    <div class="experience-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));">
+      <div class="exp-card">
+        <span class="exp-icon">❄️</span>
+        <h4>Winter · Heart Healing</h4>
+        <p>Homeschooling without support, or with a lot of opinions, can wound. We heal the heart first, get honest about what's weighing on you, and begin again.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">🌱</span>
+        <h4>Spring · Who You Are</h4>
+        <p>Your values, your mission, your messaging. Remap your routines and your brand around the life you're really living. Your first CRAFT planning session.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">☀️</span>
+        <h4>Summer · Refuel & Celebrate</h4>
+        <p>Play, craft, and check in. Celebrate what's changed, refill your CRAFT plan, and recommit for the rest of the year.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-icon">🍂</span>
+        <h4>Fall · Letting Go</h4>
+        <p>Release what you don't need to carry into winter. Wrap up the year with ritual, rest, and a clear head. Then the circle returns to heart and energy healing.</p>
+      </div>
+    </div>
+    <p class="section-body" style="max-width:760px;margin:40px auto 0;text-align:center;font-size:1.1rem;">
+      Every gathering includes a creative activity, a movement practice, and all your meals,
+      with astrology and Human Design woven through.
+    </p>
+  </div>
+</div>
+
+<!-- WALK AWAY -->
+<div class="content-section">
+  <p class="section-eyebrow">What You'll Walk Away With</p>
+  <h2 class="section-title">More than a weekend away. <em>A rhythm you can keep.</em></h2>
+  <div class="experience-grid" style="margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));">
+    <div class="exp-card"><span class="exp-icon">🗺️</span><h4>A daily rhythm that fits</h4><p>Routines mapped to your chart and your family's real pace, not someone else's schedule.</p></div>
+    <div class="exp-card"><span class="exp-icon">🪞</span><h4>Clarity on who you are</h4><p>Your values, mission, and message, so you can build a personal brand or business on purpose.</p></div>
+    <div class="exp-card"><span class="exp-icon">🧶</span><h4>Time to make something</h4><p>A creative activity every gathering, because moms rarely get to make something just for themselves.</p></div>
+    <div class="exp-card"><span class="exp-icon">🤝</span><h4>Your people</h4><p>Moms who get it, in a small circle that continues between seasons.</p></div>
+  </div>
+</div>
+
+<!-- KIDS -->
+<div style="background:var(--cream);padding:80px max(24px,env(safe-area-inset-left,0px));">
+  <div style="max-width:820px;margin:0 auto;">
+    <p class="section-eyebrow">Bringing Your Kids</p>
+    <h2 class="section-title">You don't have to <em>choose.</em></h2>
+    <div class="divider"></div>
+    <p class="section-body" style="max-width:100%;">
+      Moms can bring their daughters. The winter venue has two houses: the main house is where the
+      circle gathers, and the second is the kids' space, with activities, snacks, and a caregiver.
+      On-site childcare is available during sessions. This is an intentional women's circle, so sons
+      aren't part of the retreat space.
+      <br><br>
+      Not everyone has a healthy village, and single moms shouldn't have to pass on this because of it.
+      A limited number of reduced-rate seats are set aside for single moms. Ask about them when you register.
+    </p>
+  </div>
+</div>
+
+<!-- HOST -->
+<div class="content-section">
+  <p class="section-eyebrow">Your Host</p>
+  <h2 class="section-title">Hi, I'm <em>Tiffani.</em></h2>
+  <div class="divider"></div>
+  <p class="section-body" style="max-width:760px;">
+    I homeschool my daughters, and I'm a self-love coach, Reiki practitioner, restorative yoga
+    teacher, and the creator of the CRAFT framework. I built these retreats because I wanted a place
+    for homeschool moms like me to gather, get a break from doing it all, and plan a life that fits
+    our families and ourselves.
+  </p>
+  <p style="font-size:0.95rem;letter-spacing:0.08em;color:var(--muted);margin-top:20px;">Self-Love Coach · Usui &amp; Womb Reiki Practitioner · Restorative Yoga Teacher · Holistic Birth Doula · CRAFT Framework Creator · Astro-HD Guide</p>
+</div>
+
+<!-- INVEST -->
+<div class="investment-section" id="invest">
+  <div class="investment-inner">
+    <p class="section-eyebrow">Your Investment</p>
+    <h2 class="section-title">Choose how you <em>show up.</em></h2>
+    <p class="section-body" style="max-width:580px;">
+      12 seats per gathering. Winter (February 19–22, 2027) is open now. Spring, Summer, and Fall
+      dates and locations are being confirmed, and full-year members hear first.
+    </p>
+    <div class="pricing-grid">
+      <p class="pricing-group-label">Winter · Heart Healing</p>
+      <div class="pricing-card">
+        <h3>Pay in Full</h3>
+        <div class="price-amount">$2,500</div>
+        <p class="price-note">One payment · reserve your seat today</p>
+        <ul class="pricing-includes">
+          <li>3 nights accommodation (Friday to Monday)</li>
+          <li>All meals included</li>
+          <li>Birth chart and Human Design reading</li>
+          <li>A creative activity and restorative yoga</li>
+          <li>Heart healing circle and Reiki closing ritual</li>
+        </ul>
+        <a href="https://tally.so/r/M1b4EX" target="_blank" class="pricing-cta">Reserve My Spot</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Payment Plan</h3>
+        <div class="price-amount" style="font-size:2rem;">$2,600</div>
+        <p class="price-note">$500 deposit + 2 payments of $1,050 (Jan 1 &amp; Feb 1)</p>
+        <ul class="pricing-includes">
+          <li>Everything in Pay in Full</li>
+          <li>Spot held with $500 deposit</li>
+          <li>Final payment due Feb 1</li>
+        </ul>
+        <a href="https://tally.so/r/M1b4EX" target="_blank" class="pricing-cta">Start With a Deposit</a>
+      </div>
+
+      <p class="pricing-group-label" style="margin-top:32px;">All 4 Gatherings — Save $1,000</p>
+      <div class="pricing-card featured">
+        <h3>Full Year — Paid in Full ✦</h3>
+        <div class="price-amount">$9,000</div>
+        <p class="price-sub" style="color:rgba(255,255,255,0.7);margin-bottom:20px;">Save $1,000 vs. booking individually</p>
+        <ul class="pricing-includes">
+          <li>Winter, Spring, Summer &amp; Fall</li>
+          <li>Priority spot for all 4</li>
+          <li>Private community group between gatherings</li>
+          <li>Live full moon calls with the circle</li>
+        </ul>
+        <a href="https://tally.so/r/M1b4EX" target="_blank" class="pricing-cta">Claim My Full Year</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Full Year — Payment Plan</h3>
+        <div class="price-amount" style="font-size:2rem;">$9,300</div>
+        <p class="price-note">$900 deposit + $840/mo × 10 months (Jan–Oct)</p>
+        <ul class="pricing-includes">
+          <li>Everything in Full Year, Paid in Full</li>
+          <li>Paid off before the fall gathering</li>
+        </ul>
+        <a href="https://tally.so/r/M1b4EX" target="_blank" class="pricing-cta">Start With a Deposit</a>
+      </div>
+    </div>
+    <p style="font-size:1rem;line-height:1.7;color:rgba(255,255,255,0.78);max-width:720px;margin:36px auto 0;text-align:center;">
+      <strong style="color:var(--gold);font-weight:600;">Not included:</strong> travel and personal expenses.<br>
+      <strong style="color:var(--gold);font-weight:600;">Add-ons at registration:</strong> childcare, 1:1 coaching calls, and 4-month 1:1 async coaching with Tiffani.
+    </p>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="faq-section">
+  <p class="section-eyebrow">Questions</p>
+  <h2 class="section-title">The things you're <em>wondering.</em></h2>
+  <div class="faq-item"><h4>Is this a faith-based retreat?</h4><p>No. It's spirit-led, with astrology, Human Design, energy work, and ritual, and it isn't centered on any one religion. If you're looking for a faith-centered retreat, this probably isn't the right fit.</p></div>
+  <div class="faq-item"><h4>Do I have to homeschool to come?</h4><p>The gatherings are built for homeschool moms, but women hoping to become moms, and moms who've finished homeschooling, are welcome too.</p></div>
+  <div class="faq-item"><h4>Do I need to know astrology or Human Design?</h4><p>Not at all. If you're new, you'll leave with a foundation. If you know some, you'll go deeper.</p></div>
+  <div class="faq-item"><h4>Can I bring my kids?</h4><p>Daughters are welcome, and on-site childcare is available during sessions. Sons aren't part of the retreat space. Ask us about reduced-rate seats for single moms.</p></div>
+  <div class="faq-item"><h4>Where is it?</h4><p>Winter is hosted across two private houses in Alabama. Full details go out after you reserve. Spring, Summer, and Fall locations are still being confirmed.</p></div>
+  <div class="faq-item"><h4>Is there a refund policy?</h4><p>Deposits are non-refundable but transferable. If something comes up, you can transfer your spot to another woman.</p></div>
+</div>
+
+<!-- FOOTER CTA -->
+<div style="background:var(--accent);padding:80px max(24px,env(safe-area-inset-left,0px));text-align:center;">
+  <p style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:16px;">12 seats · February 19–22, 2027</p>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:300;color:white;margin-bottom:32px;text-wrap:balance;">You spend your days holding everyone else's world.<br><em style="color:var(--gold);">Come hold yours.</em></h2>
+  <a href="https://tally.so/r/M1b4EX" target="_blank" class="btn btn-gold">Reserve Your Winter Spot →</a>
+</div>
+
+<footer>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:white;margin-bottom:12px;">Rise & Glow Lifestyle</p>
+  <p>Questions? <a href="https://instagram.com/iamtiffanis" target="_blank">@iamtiffanis</a> on Instagram</p>
+  <br>
+  <p><a href="index.html">← Back to all retreats</a></p>
+  <br>
+  <p style="font-size:0.72rem;opacity:0.5;">© 2027 Rise & Glow Lifestyle</p>
+</footer>
