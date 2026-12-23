@@ -128,3 +128,20 @@ h1 em, h2 em, h3 em { color: var(--rose); font-style: italic; }
 .footer-nav a:hover { text-decoration: underline; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+
+/* calendar rows */
+.cal { display: grid; gap: 10px; }
+.cal-row { display: grid; grid-template-columns: 110px 110px 1fr auto; gap: 8px 16px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+.cal-row .m { font-family: var(--display); font-size: 1.35rem; font-weight: 600; color: var(--ink); }
+.cal-row .s { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.cal-row .c { color: var(--muted); min-width: 0; }
+.cal-row .c b { color: var(--ink); }
+.cal-row .c small { color: var(--muted); }
+.cal-row .btn { padding: 9px 18px; font-size: 0.85rem; white-space: nowrap; }
+.cal-row.retreat { border-color: var(--rose); background: linear-gradient(170deg, var(--panel2), #3a1230); }
+@media (max-width: 720px) {
+  .cal-row { grid-template-columns: 1fr; gap: 4px; padding: 16px 18px; }
+  .cal-row .btn { justify-self: start; margin-top: 8px; }
+}
+.craft-line { font-size: 0.88rem; color: var(--gold) !important; margin-top: auto; }
+.craft-line b { color: var(--ink); }
